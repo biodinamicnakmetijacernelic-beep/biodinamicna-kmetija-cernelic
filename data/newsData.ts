@@ -2,6 +2,115 @@ import { NewsItem } from '../types';
 
 export const STATIC_NEWS: NewsItem[] = [
   {
+    id: 'osnove-biodinamicne-metode-pridelave-hrane-ucno-gradivo-2026',
+    title: 'Osnove biodinamične metode pridelave hrane – učno gradivo za svetovalce (2026–2027)',
+    slug: 'osnove-biodinamicne-metode-pridelave-hrane-ucno-gradivo-2026',
+    publishedAt: '2026-12-06T09:00:00.000Z',
+    category: 'Strokovno gradivo',
+    image: '/images/gradivo-osnove-biodinamicne-metode-2026-2027.jpg',
+    pdfUrl: '/gradivo-osnove-biodinamicne-metode-2026-2027.pdf',
+    body: [
+      {
+        _key: 'gradivo-intro',
+        _type: 'block',
+        style: 'normal',
+        children: [
+          {
+            _key: 'g1',
+            _type: 'span',
+            marks: [],
+            text: 'Objavljamo novo strokovno in učno gradivo **Osnove biodinamične metode pridelave hrane**, pripravljeno za usposabljanje kmetijskih svetovalcev v okviru javnega razpisa za podintervencijo *Usposabljanje svetovalcev za leti 2026 in 2027* (SN SKP 2023–2027). Gradivo sta za Zvezo biodinamikov Slovenije sooblikovala tudi naša kmetija in Zvone Černelič.'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-meta',
+        _type: 'block',
+        style: 'blockquote',
+        children: [
+          {
+            _key: 'g2',
+            _type: 'span',
+            marks: [],
+            text: '📘 **Naslov:** Osnove biodinamične metode pridelave hrane\n✍️ **Avtorji (za Zvezo biodinamikov Slovenije):** Majda Hriberšek, Zvone Černelič, Sonja Vavken, Staša Polajnar\n🏛️ **Odgovorna institucija:** Kmetijsko gozdarska zbornica Slovenije (KGZS)\n🌱 **Organ upravljanja (SN SKP 2023–2027):** Ministrstvo za kmetijstvo\n📄 **Obseg:** 55 strani (verzija 5, 24. 11. 2026)'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-vsebina-naslov',
+        _type: 'block',
+        style: 'h2',
+        children: [
+          {
+            _key: 'g3',
+            _type: 'span',
+            marks: [],
+            text: 'Kaj zajema učno gradivo'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-kazalo',
+        _type: 'block',
+        style: 'normal',
+        children: [
+          {
+            _key: 'g4',
+            _type: 'span',
+            marks: [],
+            text: '• **1. Biodinamika v svetu** in vloga mednarodne organizacije BFDI\n• **2. Demeter standard** – temeljna načela in postopek certificiranja\n• **3. Biodinamika v Sloveniji** in pomen biodinamičnih društev\n• **4. Primeri biodinamičnega kmetovanja v Evropi** (Nemčija, Italija, Češka in Slovaška, Poljska)\n• **5. Pomen mednarodnega povezovanja** za razvoj biodinamike\n• **6. Biodinamični preparati** (preparati za škropljenje, kompostni preparati, njivska preslica, GMT po Mariji Thun)\n• **7. Primer dobre prakse: Biodinamična kmetija Černelič** (str. 40–55)'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-cernelic-naslov',
+        _type: 'block',
+        style: 'h2',
+        children: [
+          {
+            _key: 'g5',
+            _type: 'span',
+            marks: [],
+            text: 'Biodinamična kmetija Černelič kot primer dobre prakse'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-cernelic-opis',
+        _type: 'block',
+        style: 'normal',
+        children: [
+          {
+            _key: 'g6',
+            _type: 'span',
+            marks: [],
+            text: 'Zaključno poglavje gradiva podrobno predstavlja delovanje naše kmetije – od razvoja biodinamičnega načina kmetovanja in pridelovalne usmeritve do skrbi za rodovitnost tal, kroženja hranil, obdelave tal s podrahljavanjem brez klasičnega oranja, uporabe biodiverzitetnih mešanic za regeneracijo tal, varstva rastlin ter prenosa znanja, trženja in prejetih priznanj.'
+          }
+        ]
+      },
+      {
+        _key: 'gradivo-pdf-embed',
+        _type: 'pdfEmbed',
+        name: 'Osnove biodinamične metode pridelave hrane (Gradivo JR svetovalci 2026–2027)',
+        size: '4.3',
+        url: '/gradivo-osnove-biodinamicne-metode-2026-2027.pdf'
+      },
+      {
+        _key: 'gradivo-povezava',
+        _type: 'block',
+        style: 'normal',
+        children: [
+          {
+            _key: 'g7',
+            _type: 'span',
+            marks: [],
+            text: '[Prenesi celotno gradivo v PDF formatu (4,3 MB)](/gradivo-osnove-biodinamicne-metode-2026-2027.pdf)'
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: 'vabilo-nadaljevalno-usposabljanje-iz-biodinamike-2026',
     title: 'Vabilo na nadaljevalno usposabljanje iz biodinamike na Biodinamični kmetiji Černelič',
     slug: 'vabilo-na-nadaljevalno-usposabljanje-iz-biodinamike',
